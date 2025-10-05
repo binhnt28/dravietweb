@@ -1,0 +1,111 @@
+Yêu cầu xây dựng Website Bán Yến Online
+1. Mục tiêu
+
+Xây dựng một website thương mại điện tử chuyên bán sản phẩm Yến (tổ yến thô, yến tinh chế, yến chưng sẵn...).
+
+Hỗ trợ khách hàng đặt hàng nhanh chóng, thanh toán online/offline, và quản lý đơn hàng hiệu quả.
+
+Tăng độ tin cậy thương hiệu và trải nghiệm mua sắm thuận tiện.
+
+2. Chức năng chính
+a. Trang chủ
+
+Banner quảng cáo, video/ảnh giới thiệu.
+
+Danh mục sản phẩm nổi bật.
+
+Chương trình khuyến mãi, combo sản phẩm.
+
+Feedback/đánh giá từ khách hàng.
+
+b. Danh mục sản phẩm
+
+Hiển thị theo loại: Yến thô, Yến tinh chế, Yến chưng, Combo quà tặng.
+
+Bộ lọc: giá, loại sản phẩm, trọng lượng.
+
+Mỗi sản phẩm có: hình ảnh, mô tả, giá bán, khuyến mãi, nút Mua ngay / Thêm giỏ hàng.
+
+c. Chi tiết sản phẩm
+
+Hình ảnh nhiều góc chụp.
+
+Mô tả chi tiết (nguồn gốc, công dụng, cách sử dụng).
+
+Giá bán, tùy chọn trọng lượng.
+
+Đánh giá và bình luận khách hàng.
+
+d. Giỏ hàng & Thanh toán
+
+Thêm/xóa/sửa số lượng sản phẩm trong giỏ.
+
+Tính tổng tiền + phí vận chuyển.
+
+Hỗ trợ thanh toán: COD, chuyển khoản, ví điện tử (Momo, ZaloPay, VNPay...).
+
+Nhập mã giảm giá, voucher.
+
+e. Quản lý đơn hàng (cho khách hàng)
+
+Xem lịch sử đơn hàng.
+
+Theo dõi trạng thái: Chờ xác nhận → Đang giao → Hoàn tất.
+
+f. Trang giới thiệu
+
+Thông tin thương hiệu.
+
+Quy trình khai thác, sản xuất, đảm bảo chất lượng.
+
+g. Blog/Tin tức
+
+Kiến thức về yến, cách sử dụng, lợi ích sức khỏe.
+
+Bài viết SEO để tăng traffic tự nhiên.
+
+h. Liên hệ / Hỗ trợ khách hàng
+
+Form liên hệ trực tiếp.
+
+Hotline/Zalo chat.
+
+Live chat (tích hợp Facebook Messenger hoặc Tawk.to).
+
+3. Quản trị (Admin)
+
+Đăng nhập quản trị.
+
+Quản lý sản phẩm (thêm, sửa, xóa, upload ảnh).
+
+Quản lý đơn hàng.
+
+Quản lý khách hàng.
+
+Quản lý mã giảm giá.
+
+Báo cáo doanh thu.
+
+4. Công nghệ đề xuất
+
+FE: ReactJS / VueJS + TailwindCSS.
+
+BE: Node.js (Express) hoặc Laravel.
+
+DB: MySQL / PostgreSQL.
+
+Triển khai: Hosting/VPS hoặc Cloud (AWS, GCP, DigitalOcean).
+
+Thanh toán: tích hợp VNPay, Momo, ZaloPay.
+
+5. Yêu cầu khác
+
+Responsive (PC, mobile, tablet).
+
+Giao diện thân thiện, màu sắc sang trọng (tông vàng - trắng - nâu).
+
+Tối ưu SEO chuẩn Google.
+
+Bảo mật SSL.
+
+Tích hợp Google Analytics, Facebook Pixel.
